@@ -1,5 +1,5 @@
 
-# ggflow (archived): Draw Flow Chart based on 'ggtree'
+# ggflow: Draw Flow Chart based on 'ggtree'
 
 The functionality of this package has been integrated into
 [ggtangle](https://cran.r-project.org/package=ggtangle). Use `ggtangle::ggflow()`
