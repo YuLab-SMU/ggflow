@@ -1,5 +1,12 @@
 
-# ggflow: Draw Flow Chart based on 'ggtree'
+# ggflow (archived): Draw Flow Chart based on 'ggtree'
+
+The functionality of this package has been integrated into
+[ggtangle](https://cran.r-project.org/package=ggtangle). Use `ggtangle::ggflow()`
+for flow charts built from `from`/`to` data or igraph objects.
+
+This package is archived and will no longer be updated. Existing examples below
+are retained for reference.
 
 
 ## Simple Example
